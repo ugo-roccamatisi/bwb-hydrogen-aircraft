@@ -10,7 +10,8 @@ Flagship group design project of the MSc in Aerospace Vehicle Design at Cranfiel
 
 Engine integration lead: positioning the propulsion on a flying wing and meeting certification requirements, working closely with the other teams to reconcile everyone's constraints.
 
-- Turbofan positioning, nacelle and thrust reverser design (SolidWorks, 3DEXPERIENCE).
+- Turbofan positioning, supported by a preliminary aerodynamic CFD study (Star-CCM+).
+- Nacelle and thrust reverser design (SolidWorks, 3DEXPERIENCE).
 - Trade-offs between interference drag, maintenance access and cabin noise.
 - Compliance analysis with EASA CS-25 standards, notably the rotor burst hazard.
 
